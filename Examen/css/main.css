@@ -1,0 +1,94 @@
+body {
+    /* Fuente: Más moderna y limpia */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Fondo: Gris claro más fresco */
+    background: #eef1f9;
+    padding: 30px;
+    max-width: 700px;
+    /* Aumento ligero del ancho máximo */
+    margin: auto;
+    line-height: 1.6;
+}
+
+h2,
+h3 {
+    text-align: center;
+    /* Color de encabezado: Morado oscuro */
+    color: #4a148c;
+    /* Tamaño de H2 un poco más grande */
+    font-size: 1.8em;
+    margin-bottom: 25px;
+}
+
+button {
+    display: block;
+    margin: 25px auto;
+    padding: 12px 22px;
+    /* Aumento del padding */
+    /* Fondo del botón: Azul eléctrico principal */
+    background: #007bff;
+    /* Color del texto: Blanco puro */
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    /* Bordes más redondeados */
+    cursor: pointer;
+    /* Tamaño de fuente del botón */
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    /* Sombra sutil */
+}
+
+button:hover {
+    /* Hover del botón: Tono de azul más oscuro */
+    background: #0056b3;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.tarea {
+    padding: 15px;
+    /* Aumento del padding de la tarea */
+    background: white;
+    /* Borde más suave */
+    border: 1px solid #dcdcdc;
+    margin-bottom: 12px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.2s, box-shadow 0.2s;
+    /* Tamaño de letra para la descripción de la tarea */
+    font-size: 1.05em;
+}
+
+.tarea:hover {
+    /* Hover de la tarea: Tono de morado muy claro */
+    background: #f3f0ff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Prioridades con Colores de Acento --- */
+.alta {
+    /* Prioridad Alta: Rojo intenso */
+    border-left: 8px solid #dc3545;
+}
+
+.media {
+    /* Prioridad Media: Naranja vibrante */
+    border-left: 8px solid #ffc107;
+}
+
+.baja {
+    /* Prioridad Baja: Verde bosque */
+    border-left: 8px solid #28a745;
+}
+
+/* --- Tarea realizada --- */
+.realizada {
+    /* Fondo de realizada: Tono de verde pastel */
+    background: #e9ecef !important;
+    text-decoration: line-through;
+    color: #777777;
+    /* Color de texto más tenue */
+    opacity: 0.8;
+}
